@@ -1,0 +1,626 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- https://go.microsoft.com/fwlink/?LinkID=208121. -->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>F:\Projects\Wall2Wall\Wall2Wall\Wall2Wall\bin\app.publish\</_PublishTargetUrl>
+    <History>True|2025-06-25T08:09:31.1541040Z||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include=".vs/inspaire/config/applicationhost.config">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include=".vs/inspaire/FileContentIndex/41ac4818-e291-4bcc-a4a0-bf4f3a237aa4.vsidx">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include=".vs/inspaire/FileContentIndex/5064949a-c437-4255-9cd1-aed0d6809794.vsidx">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include=".vs/inspaire/FileContentIndex/5d196539-e595-4c18-a838-0814081875a6.vsidx">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include=".vs/inspaire/FileContentIndex/85a8bd0f-b8b0-4b21-b7e7-6b4fc0d25e25.vsidx">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include=".vs/inspaire/FileContentIndex/b541bde4-bf48-4ef5-a48a-28bbe8ae7783.vsidx">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include=".vs/inspaire/v17/.wsuo">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include=".vs/inspaire/v17/DocumentLayout.backup.json">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include=".vs/inspaire/v17/DocumentLayout.json">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include=".vs/slnx.sqlite">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include=".vs/VSWorkspaceState.json">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="404.html">
+      <publishTime>06/24/2025 11:22:35</publishTime>
+    </File>
+    <File Include="about.html">
+      <publishTime>06/24/2025 20:18:44</publishTime>
+    </File>
+    <File Include="bin/Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll">
+      <publishTime>09/05/2018 16:10:50</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe.config">
+      <publishTime>08/08/2018 12:18:12</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.rsp">
+      <publishTime>08/08/2018 12:09:42</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.exe">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.exe.config">
+      <publishTime>08/08/2018 12:18:34</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.rsp">
+      <publishTime>08/08/2018 12:09:56</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Build.Tasks.CodeAnalysis.dll">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.dll">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.Scripting.dll">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.dll">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.Scripting.dll">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.VisualBasic.dll">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CSharp.Core.targets">
+      <publishTime>08/08/2018 12:09:42</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.DiaSymReader.Native.amd64.dll">
+      <publishTime>12/05/2017 09:36:44</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.DiaSymReader.Native.x86.dll">
+      <publishTime>12/05/2017 09:36:44</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Managed.Core.targets">
+      <publishTime>08/08/2018 12:09:42</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.VisualBasic.Core.targets">
+      <publishTime>08/08/2018 12:09:42</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Win32.Primitives.dll">
+      <publishTime>11/05/2016 18:55:32</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.AppContext.dll">
+      <publishTime>11/05/2016 18:55:34</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Collections.Immutable.dll">
+      <publishTime>05/16/2018 03:29:34</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Console.dll">
+      <publishTime>11/05/2016 18:55:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.DiagnosticSource.dll">
+      <publishTime>11/05/2016 18:55:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.FileVersionInfo.dll">
+      <publishTime>11/05/2016 18:55:56</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.StackTrace.dll">
+      <publishTime>11/05/2016 18:55:52</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Globalization.Calendars.dll">
+      <publishTime>11/05/2016 18:56:02</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.Compression.dll">
+      <publishTime>11/05/2016 18:56:08</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.Compression.ZipFile.dll">
+      <publishTime>11/05/2016 18:56:04</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.FileSystem.dll">
+      <publishTime>11/05/2016 18:56:08</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.FileSystem.Primitives.dll">
+      <publishTime>11/05/2016 18:56:08</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Net.Http.dll">
+      <publishTime>11/05/2016 18:56:30</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Net.Sockets.dll">
+      <publishTime>11/05/2016 18:56:34</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Reflection.Metadata.dll">
+      <publishTime>05/16/2018 03:29:44</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Runtime.InteropServices.RuntimeInformation.dll">
+      <publishTime>11/05/2016 18:57:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Algorithms.dll">
+      <publishTime>11/05/2016 18:57:14</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Encoding.dll">
+      <publishTime>11/05/2016 18:57:08</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Primitives.dll">
+      <publishTime>11/05/2016 18:57:18</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.X509Certificates.dll">
+      <publishTime>11/05/2016 18:57:18</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Text.Encoding.CodePages.dll">
+      <publishTime>11/05/2016 18:57:20</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Threading.Tasks.Extensions.dll">
+      <publishTime>11/05/2016 18:57:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.ValueTuple.dll">
+      <publishTime>11/05/2016 18:57:30</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.ReaderWriter.dll">
+      <publishTime>11/05/2016 18:57:36</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XmlDocument.dll">
+      <publishTime>11/05/2016 18:57:34</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XPath.dll">
+      <publishTime>11/05/2016 18:57:40</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XPath.XDocument.dll">
+      <publishTime>11/05/2016 18:57:34</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe.config">
+      <publishTime>08/08/2018 12:18:18</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.rsp">
+      <publishTime>08/08/2018 12:09:46</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe">
+      <publishTime>08/08/2018 05:38:48</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe.config">
+      <publishTime>08/08/2018 12:18:16</publishTime>
+    </File>
+    <File Include="bin/Wall2Wall.dll">
+      <publishTime>06/25/2025 13:39:30</publishTime>
+    </File>
+    <File Include="bin/Wall2Wall.pdb">
+      <publishTime>06/25/2025 13:39:30</publishTime>
+    </File>
+    <File Include="contact.html">
+      <publishTime>06/24/2025 20:18:57</publishTime>
+    </File>
+    <File Include="css/all.min.css">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="css/animate.css">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="css/bootstrap.min.css">
+      <publishTime>06/22/2025 20:22:25</publishTime>
+    </File>
+    <File Include="css/custom.css">
+      <publishTime>06/24/2025 20:26:14</publishTime>
+    </File>
+    <File Include="css/magnific-popup.css">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="css/mousecursor.css">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="css/slicknav.min.css">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="css/swiper-bundle.min.css">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/404-error-img.png">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/about-img-1.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/about-img-2.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/about-us-bg-shape.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/arrow-accent.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/arrow-dark.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/arrow-white.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/author-1.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/Banner1.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/Banner2.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/Banner3.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/best-selling-img-1.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/best-selling-img-2.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/client-logo-1.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/client-logo-2.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/client-logo-3.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/client-logo-4.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/company-logo-1.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/company-logo-2.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/company-logo-3.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/company-logo-4.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/company-logo-5.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/contact-us-image.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/error-page-bg.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/faqs-image.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/favicon.png">
+      <publishTime>06/22/2025 16:40:00</publishTime>
+    </File>
+    <File Include="images/footer-logo.png">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/footer-logo.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/gallery-1.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/gallery-2.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/gallery-3.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/gallery-4.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/gallery-5.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/gallery-6.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/gallery-7.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/gallery-8.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/gallery-9.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/hero-bg-2.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/hero-bg.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/icon-about-facility-1.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/icon-about-facility-2.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/icon-blockquote.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/icon-how-we-work-1.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/icon-how-we-work-2.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/icon-how-we-work-3.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/icon-how-we-work-4.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/icon-mail.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/icon-our-mission.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/icon-our-vision.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/icon-phone.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/icon-sub-heading.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/icon-why-choose-1.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/icon-why-choose-2.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/icon-why-choose-3.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/intro-video-bg.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/loader.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/logo.png">
+      <publishTime>06/25/2025 09:05:56</publishTime>
+    </File>
+    <File Include="images/logo.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/our-skill-img-1.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/our-skill-img-2.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/our-skill-img-3.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/our-skill-img-bg-dot.svg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/page-header-bg.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/post-1.jpg">
+      <publishTime>06/22/2025 20:02:18</publishTime>
+    </File>
+    <File Include="images/post-2.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/post-3.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/post-4.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/post-5.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/post-6.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/project-1.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/project-2.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/project-3.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/project-4.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/project-5.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/project-6.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/section-bg-shape-1.svg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/section-bg-shape-2.svg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/service-1.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/service-2.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/service-3.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/service-4.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/service-5.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/service-6.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/service-entry-img.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/sidebar-cta-img.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/team-1.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/team-2.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/team-3.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/testimonial-img.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/testimonial-quote.svg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/walltowall-blinds.png">
+      <publishTime>06/22/2025 20:39:04</publishTime>
+    </File>
+    <File Include="images/walltowallhomedecor-curtains.png">
+      <publishTime>06/22/2025 20:39:23</publishTime>
+    </File>
+    <File Include="images/walltowallhomedecor-falseceiling.png">
+      <publishTime>06/22/2025 20:40:17</publishTime>
+    </File>
+    <File Include="images/walltowallhomedecor-wallclading.png">
+      <publishTime>06/22/2025 20:38:00</publishTime>
+    </File>
+    <File Include="images/walltowallhomedecor-walllighting.png">
+      <publishTime>06/22/2025 20:38:47</publishTime>
+    </File>
+    <File Include="images/walltowallhomedecor-wallmurals.png">
+      <publishTime>06/22/2025 20:38:30</publishTime>
+    </File>
+    <File Include="images/walltowallhomedecor-wallpainting.png">
+      <publishTime>06/22/2025 20:37:38</publishTime>
+    </File>
+    <File Include="images/walltowallhomedecor-wallpaper.png">
+      <publishTime>06/22/2025 20:39:39</publishTime>
+    </File>
+    <File Include="images/why-choose-img-1.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/why-choose-img-2.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/why-choose-img-3.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="images/why-choose-img-4.jpg">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="index.html">
+      <publishTime>06/24/2025 20:18:33</publishTime>
+    </File>
+    <File Include="js/bootstrap.min.js">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="js/function.js">
+      <publishTime>06/25/2025 13:35:34</publishTime>
+    </File>
+    <File Include="js/gsap.min.js">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="js/isotope.min.js">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="js/jquery-3.7.1.min.js">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="js/jquery.counterup.min.js">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="js/jquery.magnific-popup.min.js">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="js/jquery.mb.YTPlayer.min.js">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="js/jquery.slicknav.js">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="js/jquery.waypoints.min.js">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="js/magiccursor.js">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="js/parallaxie.js">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="js/ScrollTrigger.min.js">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="js/SmoothScroll.js">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="js/SplitText.js">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="js/swiper-bundle.min.js">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="js/validator.min.js">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="js/wow.min.js">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="services.html">
+      <publishTime>06/24/2025 20:18:52</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>06/25/2025 13:39:30</publishTime>
+    </File>
+    <File Include="webfonts/fa-brands-400.ttf">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="webfonts/fa-brands-400.woff2">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="webfonts/fa-regular-400.ttf">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="webfonts/fa-regular-400.woff2">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="webfonts/fa-solid-900.ttf">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="webfonts/fa-solid-900.woff2">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="webfonts/fa-v4compatibility.ttf">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+    <File Include="webfonts/fa-v4compatibility.woff2">
+      <publishTime>06/22/2025 20:02:19</publishTime>
+    </File>
+  </ItemGroup>
+</Project>
